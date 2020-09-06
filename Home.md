@@ -2,6 +2,6 @@
 
 ## Course Journal
 
-{{Sys140}}
+[Sys140]
 
 ...
